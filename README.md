@@ -44,6 +44,15 @@ The notebook walks through:
 - seaborn / matplotlib
 - Jupyter Notebook
 
+##  Key Findings
+
+- **Peak age:** Fastest average speeds in the 50mi race came from athletes
+  in their late 20s–30s, with performance declining gradually after 40.
+- **Season matters:** Spring/fall races were consistently faster than summer
+  (~7.5+ mph vs. ~6.5–6.9 mph) — heat looks like a real drag on pace.
+- **Aging is gradual, not a cliff:** Even 60+ athletes averaged 6+ mph,
+  only ~15–30% slower than peak-age finishers.
+
 ##  Getting Started
 
 ```bash
