@@ -36,5 +36,4 @@ Two questions I added beyond the original tutorial:
 
 ## 🙏 Acknowledgments
 
-Built by following a YouTube tutorial on ultramarathon data analysis with pandas, then extended with the two questions above, key findings, and this documentation.
-
+Built by following ["Data Analyst Portfolio Project (Exploratory Data Analysis With Python Pandas)"](https://www.youtube.com/watch?v=4sZFkPw87ng) on YouTube, then extended with the two questions above, key findings, and this documentation.
