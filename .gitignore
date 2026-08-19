@@ -1,4 +1,4 @@
-# --- Data files (often large / not meant for version control) ---
+# --- Data files ---
 *.csv
 *.xlsx
 *.json
